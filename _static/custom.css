@@ -1,0 +1,83 @@
+/* 导入思源字体 */
+@import url('https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@400;500;700&family=Noto+Sans+SC:wght@400;500;700&display=swap');
+
+/* 正文字体 - 思源宋体 */
+body, p, li, td, .content, article, div, span {
+    font-family: "Noto Serif SC", "Source Han Serif SC", serif !important;
+}
+
+/* 标题字体 - 思源黑体，不加粗 */
+h2, h3, h4, h5, h6 {
+    font-family: "Noto Serif SC", "Source Han Serif SC", serif !important;
+    font-weight: 400 !important;
+    border-bottom: 1px solid #ddd !important;
+    padding-bottom: 0.3em !important;
+    margin-bottom: 0.5em !important;
+}
+
+/* 粗体文字保持加粗 */
+strong, b {
+    font-weight: 700 !important;
+}
+
+/* h1 标题特殊样式 - 带日期方块 */
+h1 {
+    font-family: "Noto Serif SC", "Source Han Serif SC", serif !important;
+    font-weight: 400 !important;
+    font-size: 1.8rem !important;
+    display: flex !important;
+    align-items: center !important;
+    background: linear-gradient(to right, #f5f5f0 0%, #ffffff 100%) !important;
+    padding: 15px 20px !important;
+    border: none !important;
+    border-left: 4px solid #6b9e3e !important;
+    margin: 20px 0 !important;
+}
+
+h1::before {
+    content: attr(data-date) !important;
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: center !important;
+    justify-content: center !important;
+    background: #6b9e3e !important;
+    color: white !important;
+    width: 70px !important;
+    height: 70px !important;
+    border-radius: 8px !important;
+    margin-right: 20px !important;
+    flex-shrink: 0 !important;
+    font-size: 2rem !important;
+    font-weight: 700 !important;
+    line-height: 1 !important;
+}
+
+/* 调整标题字体大小 */
+
+h2 {
+    font-size: 1.5rem !important;
+}
+
+h3 {
+    font-size: 1.3rem !important;
+}
+
+h4 {
+    font-size: 1.1rem !important;
+}
+
+h5 {
+    font-size: 1rem !important;
+}
+
+h6 {
+    font-size: 0.95rem !important;
+}
+
+/* 文章元信息样式 */
+.post-meta {
+    color: #666 !important;
+    font-size: 0.9rem !important;
+    margin: -10px 0 20px 0 !important;
+    font-family: "Noto Sans SC", "Source Han Sans SC", sans-serif !important;
+}

@@ -1,0 +1,24 @@
+# Table of contents
+# Learn more at https://jupyterbook.org/customize/toc.html
+
+format: jb-book
+root: intro
+chapters:
+
+- file: deep-learning/intro
+  title: 深度学习
+  sections:
+  - file: deep-learning/neural-networks
+  - file: deep-learning/cnn
+  - file: deep-learning/rnn
+
+- file: rl4llm/intro
+  title: RL4LLM
+  sections:
+  - file: rl4llm/self-evolving
+    title: Self-Evolving
+  - file: rl4llm/reasoning-bank
+    title: ReasoningBank
+
+- file: resources
+  title: 学习资源
